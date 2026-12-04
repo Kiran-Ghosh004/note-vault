@@ -27,6 +27,12 @@ class Note(Base):
         server_default=func.now(), onupdate=func.now()
     )
 
+    # Soft delete column
+    
+    deleted_at: Mapped[datetime | None] = mapped_column(
+    nullable=True, index=True
+    )
+
     user: Mapped["User"] = relationship(back_populates="notes")
     tags: Mapped[list["Tag"]] = relationship(
         secondary=note_tags, back_populates="notes"
