@@ -1,0 +1,6 @@
+alembic>=1.11.1
+cryptography>=39.0.3
+fastapi[standard]>=0.111.1
+pydantic-settings>=2.0.5
+pymysql>=1.1.1
+sqlalchemy>=2.0.20
